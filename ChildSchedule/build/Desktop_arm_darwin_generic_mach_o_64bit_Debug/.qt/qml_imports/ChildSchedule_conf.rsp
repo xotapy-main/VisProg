@@ -1,0 +1,11 @@
+-rootPath
+/Users/xotapy/Downloads/ChildScheduleQt6_macOS
+-cmake-output
+-output-file
+/Users/xotapy/Downloads/ChildScheduleQt6_macOS/build/Desktop_arm_darwin_generic_mach_o_64bit_Debug/.qt/qml_imports/ChildSchedule_conf.cmake
+-importPath
+/Users/xotapy/Downloads/ChildScheduleQt6_macOS/build/Desktop_arm_darwin_generic_mach_o_64bit_Debug
+-importPath
+/Users/xotapy/Qt/6.12.1/macos/qml
+-qrcFiles
+/Users/xotapy/Downloads/ChildScheduleQt6_macOS/build/Desktop_arm_darwin_generic_mach_o_64bit_Debug/.qt/rcc/qml_resources.qrc

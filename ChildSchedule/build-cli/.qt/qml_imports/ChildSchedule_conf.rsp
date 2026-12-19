@@ -1,0 +1,11 @@
+-rootPath
+/Users/xotapy/Downloads/ChildScheduleQt6_macOS
+-cmake-output
+-output-file
+/Users/xotapy/Downloads/ChildScheduleQt6_macOS/build-cli/.qt/qml_imports/ChildSchedule_conf.cmake
+-importPath
+/Users/xotapy/Downloads/ChildScheduleQt6_macOS/build-cli
+-importPath
+/Users/xotapy/Qt/6.12.1/macos/qml
+-qrcFiles
+/Users/xotapy/Downloads/ChildScheduleQt6_macOS/build-cli/.qt/rcc/qml_resources.qrc

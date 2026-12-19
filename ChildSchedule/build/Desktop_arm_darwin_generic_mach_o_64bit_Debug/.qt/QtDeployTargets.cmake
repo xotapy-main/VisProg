@@ -1,0 +1,3 @@
+set(__QT_DEPLOY_TARGETS "ChildSchedule")
+set(__QT_DEPLOY_TARGET_ChildSchedule_FILE "/Users/xotapy/Downloads/ChildScheduleQt6_macOS/build/Desktop_arm_darwin_generic_mach_o_64bit_Debug/ChildSchedule.app/Contents/MacOS/ChildSchedule")
+set(__QT_DEPLOY_TARGET_ChildSchedule_TYPE EXECUTABLE)

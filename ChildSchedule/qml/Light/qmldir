@@ -1,0 +1,5 @@
+module Light
+Button 6.0 Button.qml
+DialogButtonBox 6.0 DialogButtonBox.qml
+Dialog 6.0 Dialog.qml
+import QtQuick.Controls.Basic auto

@@ -1,0 +1,7 @@
+/Users/xotapy/Downloads/ChildScheduleQt6_macOS/build-cli/CMakeFiles/ChildSchedule.dir
+/Users/xotapy/Downloads/ChildScheduleQt6_macOS/build-cli/CMakeFiles/ChildSchedule_qmlimportscan.dir
+/Users/xotapy/Downloads/ChildScheduleQt6_macOS/build-cli/CMakeFiles/ChildSchedule_qmlpreview.dir
+/Users/xotapy/Downloads/ChildScheduleQt6_macOS/build-cli/CMakeFiles/edit_cache.dir
+/Users/xotapy/Downloads/ChildScheduleQt6_macOS/build-cli/CMakeFiles/rebuild_cache.dir
+/Users/xotapy/Downloads/ChildScheduleQt6_macOS/build-cli/CMakeFiles/ChildSchedule_autogen_timestamp_deps.dir
+/Users/xotapy/Downloads/ChildScheduleQt6_macOS/build-cli/CMakeFiles/ChildSchedule_autogen.dir

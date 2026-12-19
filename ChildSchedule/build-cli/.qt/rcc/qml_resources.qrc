@@ -1,0 +1,10 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="qml/Main.qml">/Users/xotapy/Downloads/ChildScheduleQt6_macOS/qml/Main.qml</file>
+    <file alias="qml/Light/Button.qml">/Users/xotapy/Downloads/ChildScheduleQt6_macOS/qml/Light/Button.qml</file>
+    <file alias="qml/Light/DialogButtonBox.qml">/Users/xotapy/Downloads/ChildScheduleQt6_macOS/qml/Light/DialogButtonBox.qml</file>
+    <file alias="qml/Light/Dialog.qml">/Users/xotapy/Downloads/ChildScheduleQt6_macOS/qml/Light/Dialog.qml</file>
+    <file alias="qml/Light/qmldir">/Users/xotapy/Downloads/ChildScheduleQt6_macOS/qml/Light/qmldir</file>
+  </qresource>
+</RCC>
+
